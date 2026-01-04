@@ -141,3 +141,13 @@ body{
   right: 3rem;
   z-index: 9999;
 }
+
+/* styling for about */
+
+.hero-actions a{
+  color: #d7d3d3; 
+}
+
+.hero-actions a:hover{
+  color: #000;
+}

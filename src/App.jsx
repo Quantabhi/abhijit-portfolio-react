@@ -1,6 +1,7 @@
 import Hero from "./components/Hero";
 import Viewwork from "./components/Viewwork"
 import Getintouch from "./components/Getintouch"
+import About from "./components/About"
 
 
 function App() {
@@ -10,6 +11,7 @@ function App() {
       <Hero />
       <Viewwork />
       <Getintouch />
+      <About />
     </>
   )
 }
