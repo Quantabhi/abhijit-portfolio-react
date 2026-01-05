@@ -151,3 +151,62 @@ body{
 .hero-actions a:hover{
   color: #000;
 }
+
+
+#Getintouch{
+  background-color: orange;
+}
+
+/* #About{
+  background-color: aqua;
+} */
+
+#Viewwork{
+  background-color: lawngreen;
+}
+
+
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-y: scroll;   /* scrolling still works */
+  scrollbar-width: none; /* Firefox */
+}
+
+/* Chrome, Edge, Safari */
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
+
+
+
+h2{
+  color: rgb(156 163 175);
+}
+
+.section-connect{
+  padding-left: 80px;
+}
+#main-ab{
+margin-top: 220px;
+
+}
+
+.section-bio{
+  padding-left: 80px;
+}
+.story{
+ padding-left: 50px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#About::before {
+  content: "";
+  display: block;
+  height: 100px;
+}

@@ -34,8 +34,8 @@ export default function Hero() {
 
         <div className="hero-actions">
           <a href="#Viewwork" className="btn primary no-underline">View Work</a>
-          <a href="#Getintouch" className="btn primary no-underline">Get in Touch</a>
           <a href="#About" className="btn primary no-underline">About</a>
+          <a href="#Getintouch" className="btn primary no-underline">Get in Touch</a>
         </div>
 
       </div>

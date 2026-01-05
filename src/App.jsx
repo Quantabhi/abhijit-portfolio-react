@@ -4,14 +4,15 @@ import Getintouch from "./components/Getintouch"
 import About from "./components/About"
 
 
+
 function App() {
 
   return (
     <>
       <Hero />
       <Viewwork />
-      <Getintouch />
       <About />
+      <Getintouch />
     </>
   )
 }
